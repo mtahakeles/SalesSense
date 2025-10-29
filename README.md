@@ -1,0 +1,2 @@
+# SalesSense
+satış metin analizi
