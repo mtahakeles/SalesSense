@@ -1,12 +1,6 @@
 # SalesSense
 satış metin analizi
-Süper — şimdi README.md dosyanı profesyonel hale getirme aşamasındasın 🎯
-README, GitHub’da projeni gören herkesin **ne işe yaradığını, nasıl çalıştığını ve nasıl kurulacağını** anlamasını sağlar.
 
-Aşağıda senin projen **SalesSense** için hazır, modern ve Türkçe bir README şablonu paylaşıyorum.
-Bunu doğrudan GitHub’daki **README.md** dosyana yapıştırabilirsin 👇
-
----
 
 ````markdown
 # 🧠 SalesSense
