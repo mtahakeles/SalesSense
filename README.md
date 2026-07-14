@@ -105,15 +105,3 @@ Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır — özgürce kullanabil
 ---
 
 > “Veriyle konuşan metinler, insanlara dokunur.” – *SalesSense AI*
-
-```
-
----
-
-İstersen bir sonraki adımda şunu da ekleyebilirim:
-- ✅ `requirements.txt` dosyası (otomatik kurulum için)
-- ✅ `.gitignore` dosyası (geçici raporları hariç tutmak için)
-- ✅ README’nin İngilizce versiyonu (uluslararası görünüm için)
-
-Hangisinden başlamak istersin?
-```
