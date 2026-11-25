@@ -1,0 +1,4 @@
+,roc_auc,pr_auc,precision_at_50pct_recall
+Base rate,0.5,0.013,0.013
+Topics only (10 flags),0.676,0.142,0.045
+TF-IDF text model,0.94,0.666,0.813

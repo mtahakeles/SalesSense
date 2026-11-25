@@ -1,0 +1,51 @@
+phrase,log_odds_ratio,z,reviews,side
+iade,3.916,88.371,2232,low
+kotu,3.958,65.666,1148,low
+degil,2.2,52.28,5367,low
+almayin,4.483,49.843,527,low
+begenmedim,5.176,48.476,480,low
+hic,2.118,47.068,4875,low
+cok kotu,5.533,43.535,415,low
+kalitesiz,4.969,42.018,356,low
+iade ettim,3.626,41.02,541,low
+gelmedi,3.667,39.903,496,low
+kirik,4.002,39.112,386,low
+farkli,2.561,37.624,1463,low
+yanlis,3.781,36.696,386,low
+yok,1.746,34.465,4987,low
+maalesef,3.707,30.998,288,low
+etmiyorum,5.123,30.849,194,low
+alakasi,5.181,30.101,186,low
+geri,3.621,30.054,288,low
+ettim,1.829,29.822,3082,low
+kirik geldi,4.589,29.634,181,low
+eksik,2.997,28.932,483,low
+urunun,2.054,28.764,1875,low
+bozuk,4.533,28.751,172,low
+geldi iade,3.631,28.08,249,low
+gibi degil,3.397,27.583,291,low
+guzel,-1.787,-46.619,166909,high
+cok,-1.187,-45.337,226375,high
+cok guzel,-2.273,-31.095,83902,high
+begendim,-2.145,-23.894,52558,high
+ederim,-2.219,-22.607,47678,high
+aldim,-0.914,-21.454,74075,high
+gayet,-1.858,-19.358,35955,high
+kaliteli,-1.454,-18.566,36655,high
+iyi,-0.959,-17.313,45959,high
+tesekkur,-2.225,-17.219,28726,high
+cok begendim,-2.581,-17.151,29975,high
+tesekkurler,-2.098,-15.967,24719,high
+cok iyi,-1.92,-15.565,23611,high
+tesekkur ederim,-2.186,-15.466,23347,high
+kullanisli,-2.04,-15.388,23013,high
+tam,-1.214,-15.268,28579,high
+tavsiye ederim,-2.479,-15.132,23201,high
+harika,-2.415,-15.127,22948,high
+aldim cok,-2.396,-13.618,18700,high
+tavsiye,-0.869,-13.442,31286,high
+gayet guzel,-1.843,-13.037,16860,high
+hediye,-1.247,-12.741,19636,high
+hizli,-1.661,-12.737,16587,high
+rahat,-1.655,-12.588,16231,high
+guzel bir,-1.942,-12.003,14250,high
