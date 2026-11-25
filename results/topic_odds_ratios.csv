@@ -1,0 +1,11 @@
+,odds_ratio,ci_low,ci_high,mentions_total,share_of_mentions_in_low_reviews
+Cheap quality,50.479,40.221,63.354,1182,0.492
+Used / fake,38.592,18.986,78.444,436,0.445
+Return / refund,26.022,20.877,32.436,3746,0.347
+Broken / defective,18.926,14.992,23.891,4525,0.265
+Wrong / missing item,12.136,9.726,15.143,2958,0.174
+No effect / skin reaction,4.483,2.41,8.338,2849,0.065
+Wore out fast,4.106,1.427,11.818,4423,0.055
+Not as pictured,3.609,2.435,5.349,11161,0.059
+Size / fit,0.906,0.692,1.186,57546,0.022
+Shipping / packaging,0.841,0.717,0.987,43977,0.015
